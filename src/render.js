@@ -42,6 +42,7 @@ export function renderPolicyYaml(presetName = 'disclose', overrides = {}) {
   const p = resolvePolicy({ ...overrides, preset: presetName });
   const v = yamlValue;
   const lines = [
+    '# yaml-language-server: $schema=https://www.schemastore.org/ai-policy.json',
     '# AI contribution policy, read by the `declared` GitHub Action and CLI.',
     `# Started from the "${presetName}" preset: ${PRESETS[presetName].summary}`,
     '# AI_POLICY.md and the PR template section are generated from this file:',
